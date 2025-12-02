@@ -1,0 +1,29 @@
+﻿  The vcpkg manifest was disabled, but we found a manifest file in E:\Learning\Rendering\openglRaytracing\. You may want to enable vcpkg manifests in your properties page or pass /p:VcpkgEnableManifest=true to the msbuild invocation.
+  main.cpp
+E:\Learning\Rendering\openglRaytracing\core\GlslProgramLoader.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+  (编译源文件“main.cpp”)
+  
+E:\Learning\Rendering\openglRaytracing\main.cpp(32,22): warning C4305: “初始化”: 从“double”到“float”截断
+E:\Learning\Rendering\openglRaytracing\main.cpp(35,23): warning C4305: “初始化”: 从“double”到“float”截断
+E:\Learning\Rendering\openglRaytracing\main.cpp(40,28): warning C4305: “初始化”: 从“double”到“float”截断
+E:\Learning\Rendering\openglRaytracing\main.cpp(110,43): warning C4267: “参数”: 从“size_t”转换到“GLsizei”，可能丢失数据
+E:\Learning\Rendering\openglRaytracing\main.cpp(288,16): warning C4305: “初始化”: 从“double”到“float”截断
+E:\Learning\Rendering\openglRaytracing\main.cpp(289,16): warning C4305: “初始化”: 从“double”到“float”截断
+E:\Learning\Rendering\openglRaytracing\main.cpp(290,16): warning C4305: “初始化”: 从“double”到“float”截断
+E:\Learning\Rendering\openglRaytracing\main.cpp(291,16): warning C4305: “初始化”: 从“double”到“float”截断
+E:\Learning\Rendering\openglRaytracing\main.cpp(292,16): warning C4305: “初始化”: 从“double”到“float”截断
+E:\Learning\Rendering\openglRaytracing\main.cpp(293,16): warning C4305: “初始化”: 从“double”到“float”截断
+E:\Learning\Rendering\openglRaytracing\main.cpp(370,16): warning C4267: “初始化”: 从“size_t”转换到“int”，可能丢失数据
+E:\Learning\Rendering\openglRaytracing\main.cpp(402,12): warning C4267: “初始化”: 从“size_t”转换到“int”，可能丢失数据
+E:\Learning\Rendering\openglRaytracing\main.cpp(461,12): warning C4267: “初始化”: 从“size_t”转换到“int”，可能丢失数据
+E:\Learning\Rendering\openglRaytracing\main.cpp(548,25): warning C4244: “初始化”: 从“double”转换到“float”，可能丢失数据
+E:\Learning\Rendering\openglRaytracing\main.cpp(557,26): warning C4244: “初始化”: 从“double”转换到“float”，可能丢失数据
+E:\Learning\Rendering\openglRaytracing\main.cpp(652,37): warning C4244: “+=”: 从“double”转换到“float”，可能丢失数据
+E:\Learning\Rendering\openglRaytracing\main.cpp(653,34): warning C4244: “+=”: 从“double”转换到“float”，可能丢失数据
+E:\Learning\Rendering\openglRaytracing\main.cpp(670,21): warning C4244: “+=”: 从“double”转换到“float”，可能丢失数据
+E:\Learning\Rendering\openglRaytracing\main.cpp(701,20): warning C4267: “初始化”: 从“size_t”转换到“int”，可能丢失数据
+E:\Learning\Rendering\openglRaytracing\main.cpp(713,59): warning C4267: “参数”: 从“size_t”转换到“int”，可能丢失数据
+E:\Learning\Rendering\openglRaytracing\main.cpp(714,16): warning C4267: “初始化”: 从“size_t”转换到“int”，可能丢失数据
+E:\Learning\Rendering\openglRaytracing\main.cpp(789,82): warning C4267: “参数”: 从“size_t”转换到“GLint”，可能丢失数据
+E:\Learning\Rendering\openglRaytracing\main.cpp(790,74): warning C4267: “参数”: 从“size_t”转换到“GLint”，可能丢失数据
+  openglRaytracing.vcxproj -> E:\Learning\Rendering\openglRaytracing\x64\Debug\openglRaytracing.exe
